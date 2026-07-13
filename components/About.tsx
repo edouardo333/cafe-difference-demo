@@ -102,7 +102,7 @@ export default function About() {
 
           <div className="group relative aspect-[4/5] w-full overflow-hidden rounded-3xl border border-beige shadow-xl">
             <Image
-              src="/images/about/interieur.jpg"
+              src="/images/about/interieur.webp"
               alt="Intérieur chaleureux du Café Différance à Montréal"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"

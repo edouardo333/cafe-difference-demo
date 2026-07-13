@@ -13,10 +13,20 @@ const body = Jost({
   weight: ["300", "400", "500", "600"],
 });
 
+const title = "Café Différance | Café indépendant à Montréal";
+const description =
+  "Café indépendant situé au 449 avenue Viger Ouest à Montréal. Cafés de spécialité, lattés, cappuccinos et pâtisseries préparés avec soin.";
+
 export const metadata: Metadata = {
-  title: "Café Différance | Café indépendant à Montréal",
-  description:
-    "Café indépendant situé au 449 avenue Viger Ouest à Montréal. Cafés de spécialité, lattés, cappuccinos, croissants et pâtisseries préparés avec soin.",
+  title,
+  description,
+  openGraph: {
+    title,
+    description,
+    locale: "fr_CA",
+    type: "website",
+    siteName: "Café Différance",
+  },
 };
 
 export default function RootLayout({

@@ -41,7 +41,7 @@ export default function Navbar() {
           }`}
         >
           <Image
-            src="/images/logo/logo.png.jpg"
+            src="/images/logo/logo.webp"
             alt="Logo Café Différance"
             width={31}
             height={30}

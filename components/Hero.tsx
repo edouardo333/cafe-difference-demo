@@ -7,7 +7,7 @@ export default function Hero() {
       className="relative flex min-h-screen items-center justify-center overflow-hidden bg-espresso"
     >
       <Image
-        src="/images/hero/hero-2.jpg"
+        src="/images/hero/hero-2.webp"
         alt="Ambiance chaleureuse du Café Différance à Montréal"
         fill
         preload

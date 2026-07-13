@@ -5,37 +5,37 @@ const items = [
     name: "Cappuccino",
     description: "Espresso, lait vapeur et mousse légère.",
     price: "5,00 $",
-    image: "/images/menu/cappuccino.jpg",
+    image: "/images/menu/cappuccino.webp",
   },
   {
     name: "Flat white",
     description: "Espresso intense et lait finement texturé.",
     price: "5,00 $",
-    image: "/images/menu/flat-white.jpg",
+    image: "/images/menu/flat-white.webp",
   },
   {
     name: "Latte",
     description: "Espresso et lait vapeur crémeux.",
     price: "5,75 $",
-    image: "/images/menu/cafe-latte.jpg",
+    image: "/images/menu/cafe-latte.webp",
   },
   {
     name: "Matcha",
     description: "Matcha et lait vapeur.",
     price: "6,00 $",
-    image: "/images/menu/matcha-latte.jpg",
+    image: "/images/menu/matcha-latte.webp",
   },
   {
     name: "Chai",
     description: "Thé chai épicé et lait vapeur.",
     price: "5,75 $",
-    image: "/images/menu/chai-latte.jpg",
+    image: "/images/menu/chai-latte.webp",
   },
   {
     name: "Cold brew",
     description: "Café infusé à froid.",
     price: "4,50 $",
-    image: "/images/menu/cold-brew.jpg",
+    image: "/images/menu/cold-brew.webp",
   },
 ];
 

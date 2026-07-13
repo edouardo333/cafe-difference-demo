@@ -1,12 +1,12 @@
 import Image from "next/image";
 
 const images = [
-  { label: "L'espace café", src: "/images/gallery/espace-cafe.jpg" },
-  { label: "Nos espressos", src: "/images/gallery/nos-espressos.jpg" },
-  { label: "Le comptoir", src: "/images/gallery/le-comptoir.jpg" },
-  { label: "Nos pâtisseries", src: "/images/gallery/nos-patisseries.jpg" },
-  { label: "Ambiance du soir", src: "/images/gallery/ambiance-du-soir.jpg" },
-  { label: "Devanture du café", src: "/images/gallery/devanture-du-cafe.jpg" },
+  { label: "L'espace café", src: "/images/gallery/espace-cafe.webp" },
+  { label: "Nos espressos", src: "/images/gallery/nos-espressos.webp" },
+  { label: "Le comptoir", src: "/images/gallery/le-comptoir.webp" },
+  { label: "Nos pâtisseries", src: "/images/gallery/nos-patisseries.webp" },
+  { label: "Ambiance du soir", src: "/images/gallery/ambiance-du-soir.webp" },
+  { label: "Devanture du café", src: "/images/gallery/devanture-du-cafe.webp" },
 ];
 
 export default function Gallery() {

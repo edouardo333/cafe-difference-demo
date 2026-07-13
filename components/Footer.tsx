@@ -19,7 +19,7 @@ export default function Footer() {
           <div>
             <p className="flex items-center gap-3 font-serif text-xl text-cream">
               <Image
-                src="/images/logo/logo.png.jpg"
+                src="/images/logo/logo.webp"
                 alt="Logo Café Différance"
                 width={31}
                 height={30}
